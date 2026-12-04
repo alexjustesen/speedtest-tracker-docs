@@ -230,3 +230,9 @@ You can now start the container accordingly the platform you are on.
 During the start the container there is a default username and password created. Use the [default login](../../security/authentication.md#default-user-account) credentials to login to the application. You can [change the default user](../../security/authentication.md#change-account-details) after logging in.
 {% endstep %}
 {% endstepper %}
+
+## Weeny Cloud
+
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/speedtest-tracker)
+
+This community deployment uses the LinuxServer image with SQLite on a Weeny server and exposes the dashboard over private HTTPS. Open the [deployment guide](https://weeny.cloud/recipes/speedtest-tracker) for first sign-in, storage paths, and backup instructions. Weeny Cloud provides support for its deployment option.
