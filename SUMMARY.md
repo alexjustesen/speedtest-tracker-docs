@@ -71,6 +71,7 @@
 ## 🤹 Contributing
 
 * [Development Environment](contributing/development-environment.md)
+* [Translations](contributing/translations.md)
 
 ## 🔗 More
 
