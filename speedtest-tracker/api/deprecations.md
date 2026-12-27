@@ -45,7 +45,7 @@ The brownout can't be turned off. The endpoint will be removed completely in a f
 {% step %}
 #### Create an API token
 
-Create an API token on `/admin/api-tokens` with the **Read Results** ability. See [Authorization](/broken/pages/31788fef963a9737a378e3f4f7c9e4e661ed1db4).
+Create an API token on `/admin/api-tokens` with the **Read Results** ability. See [Authorization](authorization.md).
 {% endstep %}
 
 {% step %}
@@ -84,7 +84,7 @@ The legacy endpoint returned download and upload in **megabits per second**. The
 | `created_at`            | `created_at`                                     |
 | `updated_at`            | `updated_at`                                     |
 
-See [Results](/broken/pages/00720e009d5a6be3548a876739350de09ddd18a1) for the full response.
+See [Results](responses/) for the full response.
 
 ### Dashboards
 
