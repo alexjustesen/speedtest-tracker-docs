@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Speedtest Tracker
+  structure:
+    - type: space
+      key: space-1
+      title: Speedtest Tracker
+      path: speedtest-tracker
+      default: true
+      content:
+        directory: ./speedtest-tracker
