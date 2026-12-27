@@ -67,6 +67,7 @@
           kind: openapi
           spec: speedtest-tracker-api
     ```
+* [Deprecations](api/deprecations.md)
 
 ## 🤹 Contributing
 
