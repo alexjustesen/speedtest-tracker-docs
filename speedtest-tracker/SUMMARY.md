@@ -71,8 +71,7 @@
 
 ## <i class="fa-user-robot">:user-robot:</i> MCP Server
 
-* [Authorization](mcp-server/authorization.md)
-* [Tools](mcp-server/tools.md)
+* [MCP Server](mcp-server/mcp-server.md)
 
 ## 🤹 Contributing
 
