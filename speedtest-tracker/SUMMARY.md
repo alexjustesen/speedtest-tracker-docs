@@ -69,6 +69,11 @@
     ```
 * [Deprecations](api/deprecations.md)
 
+## <i class="fa-user-robot">:user-robot:</i> MCP Server
+
+* [Authorization](mcp-server/authorization.md)
+* [Tools](mcp-server/tools.md)
+
 ## 🤹 Contributing
 
 * [Developing](contributing/development-environment.md)
